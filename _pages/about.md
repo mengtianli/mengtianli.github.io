@@ -9,7 +9,7 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>mtli@shu.edu.cn; limengtian@sii.edu.cn</p>
+    <p>mtli@shu.edu.cn; limengtian@sii.edu.cn; mtli@fudan.edu.cn</p>
 
 news: true # includes a list of news items
 latest_posts: false # includes a list of the newest posts
@@ -18,13 +18,26 @@ social: true # includes social icons at the bottom of the page
 academic service: true # includes a list of news items
 ---
 
-I am an Associate Professor at the [Shanghai Film Academy](https://sfa.shu.edu.cn/), Shanghai University（上海大学上海电影学院）.
+I am an **Associate Professor** at the [Shanghai Film Academy](https://sfa.shu.edu.cn/), Shanghai University（上海大学上海电影学院）, and the **Principal Investigator (PI)** of [MAGIC Lab](https://www.magic-lab.tech/).
 
-I also serve as a Faculty Mentor at the Shanghai Innovation Institute (SII)（上海创智学院导师）, hold a joint appointment at the School of Computer Engineering and Science, Shanghai University（上海大学计算机学院联聘）, and am affiliated with the Shanghai Engineering Research Center for Film Special Effects（上海电影特效工程技术研究中心）.
-I am also a postdoctoral researcher at Fudan University and the Principal Investigator (PI) of [MAGIC Lab](https://www.magic-lab.tech/).
+#### Academic Appointments & Affiliations
 
-I received my Ph.D. degree under the supervision of [Prof. Lizhuang Ma](https://baike.baidu.com/item/马利庄) and conduct postdoctoral research under the supervision of [Prof. Yu-Gang Jiang](https://baike.baidu.com/item/姜育刚/22131913) at Fudan University.
-I also closely collaborate with [Prof. Xipeng Qiu](https://xpqiu.github.io/index.html) and [Prof. Guangnan Ye](https://cs.fudan.edu.cn/ygn/list.htm).
+- **Faculty Mentor** · [Shanghai Innovation Institute (SII)](https://www.sii.edu.cn/)（上海创智学院导师）
+- **Postdoctoral Researcher** · [Institute of Trustworthy Embodied Artificial Intelligence (TEAI)](https://teai.fudan.edu.cn/), Fudan University（复旦大学可信具身智能研究院）
+- **Joint Appointment** · School of Computer Engineering and Science, Shanghai University（上海大学计算机学院）
+- **Research Affiliate** · Shanghai Engineering Research Center for Film Special Effects（上海电影特效工程技术研究中心）
+
+#### Academic Background
+
+I received my Ph.D. under the supervision of [Prof. Lizhuang Ma](https://baike.baidu.com/item/马利庄) and am currently conducting postdoctoral research with [Prof. Yu-Gang Jiang](https://baike.baidu.com/item/姜育刚/22131913) at Fudan University. I also collaborate closely with [Prof. Xipeng Qiu](https://xpqiu.github.io/index.html) and [Prof. Guangnan Ye](https://cs.fudan.edu.cn/ygn/list.htm).
+
+## Research Interests
+
+My research lies at the intersection of **Artificial Intelligence, Computer Graphics, Computer Vision, and the Arts**, with a particular focus on **AI for Film, Games, and Art**.
+
+- **AI for Film and Games:** Cinematic understanding, computational storytelling, intelligent filmmaking, procedural content generation, and interactive virtual worlds.
+- **Generative AI and Computer Graphics:** Multimodal content generation, 3D scene synthesis, neural rendering, and world models.
+- **Human–AI Interaction and Embodied Intelligence:** Human–AI co-creation, embodied agents, and intelligent tools for artistic creation.
 
 ## Research Interests
 
