@@ -18,7 +18,7 @@ social: true # includes social icons at the bottom of the page
 academic service: true # includes a list of news items
 ---
 
-I am an Assistant Professor at the [Shanghai Film Academy](https://sfa.shu.edu.cn/), Shanghai University（上海大学上海电影学院）.
+I am an Associate Professor at the [Shanghai Film Academy](https://sfa.shu.edu.cn/), Shanghai University（上海大学上海电影学院）.
 
 I also serve as a Faculty Mentor at the Shanghai Innovation Institute (SII)（上海创智学院导师）, hold a joint appointment at the School of Computer Engineering and Science, Shanghai University（上海大学计算机学院联聘）, and am affiliated with the Shanghai Engineering Research Center for Film Special Effects（上海电影特效工程技术研究中心）.
 I am also a postdoctoral researcher at Fudan University and the Principal Investigator (PI) of [MAGIC Lab](https://www.magic-lab.tech/).
